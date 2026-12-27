@@ -1,3 +1,7 @@
+> **이 저장소는 트림 포크입니다.** 원본 [google/or-tools](https://github.com/google/or-tools)(Apache-2.0, LICENSE 유지)에서 로컬에서 실제로 쓰는 Python 솔버 부분(sat·linear_solver·constraint_solver·routing·graph의 python/)만 남겼습니다. ortools 9.15.6755 고정, 외부 전송 차단 런처(unshare -rn, 환경변수 스크럽)로만 실행하고 remote_http_solve는 import하지 않습니다. 아래 원본 README의 설치 안내는 따르지 않습니다. 상세는 [ADOPTION.md](ADOPTION.md) 참조. (2026-12-28 적용)
+
+---
+
 # OR-Tools - Google Optimization Tools
 
 [![PyPI version](https://img.shields.io/pypi/v/ortools.svg)](https://pypi.org/project/ortools/)
